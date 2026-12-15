@@ -1,18 +1,34 @@
 
-# Restaurant Platform App
+# 🍽️ Platform-app - Restaurant Platform
 
-A live platform for ordering food and managing a restaurant.
+A live restaurant platform built with Go (Golang) and Neon PostgreSQL.
 
-**Tech Stack:**
-- Go (Golang) - Backend
-- Neon (PostgreSQL) - Database
-- HTML - Frontend
-- Render + GitHub - Auto-deployment on every push (CI/CD)
+Restaurants can take orders online, manage their menu, and track orders in real-time.
 
-**What It Does:**
-- Customer places a food order
-- Order is saved in Neon database
-- Restaurant sees the order live
+## 🚀 Live Demo
 
-**Live App:** [put your Render link here]
-**Built by:** G797-alt - Dar es Salaam, Tanzania
+**Live App:** https://platform-app-cj1v.onrender.com
+**Repository:** https://github.com/mgaya-dev/Platform-app
+**Built by:** mgaya-dev - Dar es Salaam, Tanzania
+
+## ✨ Features
+
+- 🍕 Online food ordering system
+- 📋 Restaurant menu management
+- 📦 Real-time order tracking
+- 💾 PostgreSQL database (Neon)
+- ☁️ Auto-deployed on Render from GitHub
+
+## 🛠️ Tech Stack
+
+- **Backend:** Go (Golang)
+- **Database:** Neon PostgreSQL
+- **Frontend:** HTML / CSS
+- **Deployment:** Render + GitHub
+
+## 📦 How to Run Locally
+
+```bash
+git clone https://github.com/mgaya-dev/Platform-app.git
+cd Platform-app
+go run .
