@@ -1,17 +1,18 @@
+
 # Restaurant Platform App
 
-Platform ya kuagiza chakula na kusimamia restaurant, inafanya kazi live.
+A live platform for ordering food and managing a restaurant.
 
-**Teknolojia Nilotumia:**
+**Tech Stack:**
 - Go (Golang) - Backend
 - Neon (PostgreSQL) - Database
 - HTML - Frontend
-- Render + GitHub - Kila nikibadilisha code, inaenda yenyewe kazini (CI/CD)
+- Render + GitHub - Auto-deployment on every push (CI/CD)
 
-**Inafanya Nini:**
-- Mteja anaagiza chakula
-- Oda inahifadhiwa kwenye Neon
-- Restaurant inaona oda live
+**What It Does:**
+- Customer places a food order
+- Order is saved in Neon database
+- Restaurant sees the order live
 
-**Live App:** [weka link yako ya Render hapa]
-**Mimi:** G797-alt - Dar es Salaam
+**Live App:** [put your Render link here]
+**Built by:** G797-alt - Dar es Salaam, Tanzania
