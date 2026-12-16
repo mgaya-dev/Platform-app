@@ -1,9 +1,7 @@
 
-# 🍽️ Platform-app - Restaurant Platform
+# 🤝 Washusema - Workers Savings & Loans Group App
 
-A live restaurant platform built with Go (Golang) and Neon PostgreSQL.
-
-Restaurants can take orders online, manage their menu, and track orders in real-time.
+A live app for a workers' mutual aid group. Members contribute, borrow, and repay with interest. Everything is calculated live.
 
 ## 🚀 Live Demo
 
@@ -13,17 +11,20 @@ Restaurants can take orders online, manage their menu, and track orders in real-
 
 ## ✨ Features
 
-- 🍕 Online food ordering system
-- 📋 Restaurant menu management
-- 📦 Real-time order tracking
-- 💾 PostgreSQL database (Neon)
-- ☁️ Auto-deployed on Render from GitHub
+- 💰 Income Fund - contributions coming in from members
+- 🆘 Emergency Fund - emergency savings
+- 📊 Expenses - tracking of money spent
+- 💳 Loans + Interest - member loans with automatic interest calculation
+- 📱 Works Offline - keeps working without internet
+- 📥 Download Excel with Interest - download full group report in Excel
+- 💬 Send to WhatsApp - send report directly to the group
+- 🗓️ Mahida 2026 Report - full year report
 
 ## 🛠️ Tech Stack
 
 - **Backend:** Go (Golang)
 - **Database:** Neon PostgreSQL
-- **Frontend:** HTML / CSS
+- **Frontend:** HTML / CSS / JavaScript
 - **Deployment:** Render + GitHub
 
 ## 📦 How to Run Locally
