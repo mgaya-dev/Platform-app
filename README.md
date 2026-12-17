@@ -1,5 +1,5 @@
 
-# 🤝 Washusema - Workers Savings & Loans Group App
+Workers Savings & Loans Group App
 
 A live app for a workers' mutual aid group. Members contribute, borrow, and repay with interest. Everything is calculated live.
 
